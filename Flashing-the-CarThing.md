@@ -15,7 +15,7 @@ Now, you can read how to install `superbird-tool` on Windows / Mac / Linux [here
 Notably, Windows needs a driver to communicate with CarThing, which you can get by using [Zadig](https://zadig.akeo.ie/).
 
 ## Downloading the correct image and extracting it
-In [this Mega folder](https://mega.nz/folder/NxNXQCaT#-n1zkoXsJuw-5rQ-ZYzRJw/folder/Ak9FVKxJ), there are a couple CarThing images to choose from. The recommended image currently is 8.4.4_adb_enabled-new.tar.xz, which (most importantly) enables ADB. This will expose the shell and some other useful utilities. However, the stock Spotify software will still be present, so you can use it as you would a stock device.
+In [this Mega folder](https://mega.nz/folder/NxNXQCaT#-n1zkoXsJuw-5rQ-ZYzRJw/folder/Zt0QFRTR), there are a couple CarThing images to choose from. The recommended image currently is 8.4.4_adb_enabled-new.tar.xz, which (most importantly) enables ADB. This will expose the shell and some other useful utilities. However, the stock Spotify software will still be present, so you can use it as you would a stock device.
 Download the image, and extract it to a folder. The folder structure should look like this:
 ```
 8.4.4_adb_enabled-new/
