@@ -47,10 +47,5 @@ You should currently be in the same folder as superbird-tool. This means that th
    replacing `<path>` with the path to the extracted folder you noted before.
 5. Make sure the command doesn't exit with an error, but tells you that the flash succeeded and that you can unplug the device.
    Unplug the CarThing and plug it back in, and it should boot as normal.
-6. Download and install the [Android SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools), and make sure the `adb` command works.
-7. Run the following command to see if your device is connected:
-   ```bash
-   adb devices
-   ```
-   Assuming you have no Android devices connected, you should see the CarThing show up here. It should show as "device".
-You have now completed the flash of the CarThing! You can now continue on with the GlanceThing setup.
+
+That's it, you have completed the flash of the CarThing! You can now continue on with the GlanceThing setup once the CarThing is booted.
