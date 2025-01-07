@@ -12,7 +12,7 @@ git clone https://github.com/thinglabsoss/superbird-tool.git
 ```
 Now, you can read how to install `superbird-tool` on Windows / Mac / Linux [here](https://github.com/thinglabsoss/superbird-tool?tab=readme-ov-file#supported-platforms). While GlanceThing only supports Windows (for now), `superbird-tool` is known to not be as stable on Windows, and could cause some issues. Therefore, if you have a Mac or Linux computer handy, you may want to use that to flash CarThing.
 
-Notably, Windows needs a driver to communicate with CarThing, which you can get by using [Zadig](https://zadig.akeo.ie/).
+Notably, Windows needs a driver to communicate with CarThing, which you can get by using [Zadig](https://zadig.akeo.ie/). Currently, `libusbK` seems to be the most stable.
 
 ## Downloading the correct image and extracting it
 [thingify.tools](https://thingify.tools/) has a collection of CarThing images, including the home-made Thing Labs image with some tweaks. Most importantly this image enables ADB, allowing us to copy files over to the CarThing. As of writing this, the latest version confirmed working is 8.9.2.
