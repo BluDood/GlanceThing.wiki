@@ -3,7 +3,7 @@ The token will be securely encrypted using your machine's TPM chip, if you have 
 
 ### Getting your `sp_dc` cookie
 
-1. Open https://open.spotify.com and log in if you haven't already
+1. Open https://open.spotify.com in an incognito/private tab and log in
 2. Open DevTools in your browser (usually CTRL+SHIFT+I)
 3. Go to `Storage` (Firefox), or `Application` (Chrome/derivatives)
 3. Go to `Cookies`, `https://open.spotify.com`, and search up `sp_dc`
