@@ -1,9 +1,17 @@
-## Introduction
-The CarThing does not ship with open shell access (for obvious reasons), so to gain full access to the CarThing you'll have to flash it with a custom operating system. For this, we'll be using [`superbird-tool`](https://github.com/thinglabsoss/superbird-tool).
+# Introduction
+The CarThing does not ship with open shell access (for obvious reasons), so to gain full access to the CarThing you'll have to flash it with a custom operating system.
 > [!NOTE]
 > If you have used the DeskThing project before, you may already have the right software installed. You can attempt to continue on with the GlanceThing setup, it will check if the current software environment looks good.
 
-## Downloading Python and `superbird-tool`
+# Using ThingFlash (recommended)
+[ThingFlash](https://github.com/BluDood/ThingFlash) provides an easy way to flash your CarThing with a guided process, so this is currently the preferred way to flash your CarThing for GlanceThing. Simply download the right version for your computer, install, and follow the guided flashing process. After you are done, you can return to GlanceThing and continue setup.
+
+[Download ThingFlash here!](https://github.com/BluDood/ThingFlash/releases)
+
+# Using `superbird-tool` (old method)
+> [!WARNING]
+> This requires you to install command line tools, and there are a lot of ways to run into all kinds of issues. It is recommended to use ThingFlash instead, which automates all these steps.
+
 You'll need at least Python 3 for this, if you do not already have it, go to [python.org](https://www.python.org/downloads/) and download the latest release (3.13.0 as of writing this).
 
 After you have downloaded Python, you can clone the GitHub repository which includes all the tools needed:
